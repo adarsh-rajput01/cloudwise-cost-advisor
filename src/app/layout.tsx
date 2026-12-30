@@ -15,15 +15,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+      <body className="min-h-screen flex flex-col text-zinc-900">
         <Navbar />
         <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           {children}
         </main>
-        <footer className="border-t border-slate-200 bg-white py-5 mt-8">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <footer className="mt-10 border-t border-zinc-200/80 bg-white/75 backdrop-blur-md">
+          <div className="h-0.5 w-full bg-gradient-to-r from-violet-500 via-rose-500 to-amber-400" />
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-500">
             <p>
-              <span className="font-semibold text-slate-700">CloudWise</span> · Problem 2 ·
+              <span className="font-semibold text-zinc-800">CloudWise</span> · Problem 2 ·
               ABES Cloud Rate Card (simulated pricing, zero real charges)
             </p>
             <p>

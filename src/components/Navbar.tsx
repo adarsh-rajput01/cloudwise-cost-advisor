@@ -17,20 +17,20 @@ export function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-zinc-200/70 bg-white/75 backdrop-blur-xl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2.5 group shrink-0">
-          <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-500 flex items-center justify-center text-white shadow-sm shadow-indigo-200 group-hover:scale-105 transition-transform">
+          <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-violet-600 via-fuchsia-500 to-orange-400 flex items-center justify-center text-white shadow-md shadow-fuchsia-200/70 group-hover:scale-105 group-hover:rotate-3 transition-all">
             <Cloud className="h-5 w-5" />
           </div>
           <div className="leading-tight">
-            <div className="font-bold text-slate-900 text-base tracking-tight flex items-center gap-1.5">
+            <div className="font-bold text-zinc-900 text-base tracking-tight flex items-center gap-1.5">
               CloudWise
-              <span className="text-[10px] font-semibold uppercase tracking-wider bg-indigo-50 text-indigo-700 px-1.5 py-0.5 rounded border border-indigo-100">
+              <span className="text-[10px] font-bold uppercase tracking-wider bg-gradient-to-r from-violet-100 to-amber-100 text-violet-800 px-1.5 py-0.5 rounded-md border border-violet-200/70">
                 ABES Cloud
               </span>
             </div>
-            <p className="text-[11px] text-slate-500 hidden sm:block">
+            <p className="text-[11px] text-zinc-500 hidden sm:block">
               Service-Model &amp; Cost Advisor
             </p>
           </div>
@@ -45,10 +45,10 @@ export function Navbar() {
                 key={href}
                 href={href}
                 className={cn(
-                  "flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors",
+                  "flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-medium whitespace-nowrap transition-all duration-150",
                   active
-                    ? "bg-indigo-50 text-indigo-700"
-                    : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                    ? "bg-gradient-to-r from-violet-600 to-fuchsia-500 text-white shadow-sm shadow-violet-300/70"
+                    : "text-zinc-600 hover:bg-zinc-100/90 hover:text-zinc-900"
                 )}
               >
                 <Icon className="h-4 w-4 shrink-0" />
