@@ -6,6 +6,8 @@
 
 ## 1. Project Overview
 - **Project Name:** CloudWise
+- **Name:** Adarsh
+- **Roll Number:** `2500320100058`
 - **Problem Chosen:** Problem 2 — CloudWise (Service-Model and Cost Advisor)
 - **Summary:** Cloud workload advisor comparing costs, elasticity, break-even, and optimal reserved/on-demand plans.
 
