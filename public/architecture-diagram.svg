@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="Inter, Segoe UI, system-ui, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1120" height="620" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1120" height="86" fill="url(#header)"/>
+  <text x="40" y="42" fill="#ffffff" font-size="26" font-weight="700">CloudWise — System &amp; Cloud Architecture</text>
+  <text x="40" y="66" fill="#c7d2fe" font-size="13">Problem 2 · Service-Model &amp; Cost Advisor · ABES Cloud Rate Card · Zero-Cost Free-Tier Stack</text>
+
+  <!-- User / Client -->
+  <rect x="40" y="210" width="180" height="170" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="40" y="210" width="180" height="36" rx="16" fill="#0f172a"/>
+  <rect x="40" y="232" width="180" height="14" fill="#0f172a"/>
+  <text x="130" y="233" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">Client Layer</text>
+  <text x="130" y="280" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">Web Browser</text>
+  <text x="130" y="302" text-anchor="middle" fill="#475569" font-size="12">Students / Evaluators</text>
+  <text x="130" y="324" text-anchor="middle" fill="#475569" font-size="12">HTTPS Requests</text>
+  <rect x="64" y="340" width="132" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="130" y="356" text-anchor="middle" fill="#4338ca" font-size="11" font-weight="600">jsPDF Report Export</text>
+
+  <!-- Vercel / PaaS Container -->
+  <rect x="280" y="124" width="530" height="380" rx="18" fill="#ffffff" stroke="#6366f1" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="304" y="152" fill="#4338ca" font-size="13" font-weight="700">Vercel Hobby (PaaS / Serverless) — Stateless Next.js 15 App</text>
+
+  <!-- Frontend UI Box -->
+  <rect x="308" y="176" width="210" height="160" rx="14" fill="#eef2ff" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="413" y="204" text-anchor="middle" fill="#312e81" font-size="14" font-weight="700">Frontend UI (CDN)</text>
+  <text x="413" y="226" text-anchor="middle" fill="#475569" font-size="12">React 19 · Tailwind CSS v4</text>
+  <text x="413" y="246" text-anchor="middle" fill="#475569" font-size="12">Recharts Visualisations</text>
+  <text x="413" y="272" text-anchor="middle" fill="#334155" font-size="11">/ · /scenarios · /compare</text>
+  <text x="413" y="290" text-anchor="middle" fill="#334155" font-size="11">/scenario/[id]</text>
+  <text x="413" y="308" text-anchor="middle" fill="#334155" font-size="11">/how-we-decide · /api-docs</text>
+
+  <!-- Serverless API Box -->
+  <rect x="570" y="176" width="212" height="160" rx="14" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+  <text x="676" y="204" text-anchor="middle" fill="#065f46" font-size="14" font-weight="700">REST API (Serverless)</text>
+  <text x="676" y="226" text-anchor="middle" fill="#475569" font-size="12">Next.js Route Handlers + Zod</text>
+  <text x="676" y="252" text-anchor="middle" fill="#064e3b" font-size="11" font-family="Consolas, monospace">GET  /health</text>
+  <text x="676" y="270" text-anchor="middle" fill="#064e3b" font-size="11" font-family="Consolas, monospace">POST /api/estimate</text>
+  <text x="676" y="288" text-anchor="middle" fill="#064e3b" font-size="11" font-family="Consolas, monospace">CRUD /api/scenarios</text>
+  <text x="676" y="306" text-anchor="middle" fill="#064e3b" font-size="11" font-family="Consolas, monospace">POST /api/parse-workload</text>
+
+  <!-- Engine Box -->
+  <rect x="308" y="366" width="474" height="114" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="545" y="394" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Pure TypeScript Calculation &amp; Advisory Engine</text>
+  <text x="545" y="418" text-anchor="middle" fill="#475569" font-size="12">src/lib/config.ts (Single Source of Truth: 70% target, min 1 inst, 1h scale-up delay)</text>
+  <text x="545" y="440" text-anchor="middle" fill="#334155" font-size="11.5">Cost Calculator · Recommendation Rules · 24h Elasticity Sim · Mixed Plan Optimiser · 48m Break-Even</text>
+  <text x="545" y="462" text-anchor="middle" fill="#64748b" font-size="11">Plain-English NLP Workload Parser (Offline / Zero API Cost)</text>
+
+  <!-- Database Box -->
+  <rect x="870" y="196" width="210" height="140" rx="16" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <rect x="870" y="196" width="210" height="36" rx="16" fill="#0284c7"/>
+  <rect x="870" y="218" width="210" height="14" fill="#0284c7"/>
+  <text x="975" y="219" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">Database Layer (DBaaS)</text>
+  <text x="975" y="264" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Neon / Supabase</text>
+  <text x="975" y="284" text-anchor="middle" fill="#475569" font-size="12">PostgreSQL (DATABASE_URL)</text>
+  <text x="975" y="308" text-anchor="middle" fill="#64748b" font-size="11">Saved Scenarios &amp; JSONB</text>
+  <text x="975" y="324" text-anchor="middle" fill="#64748b" font-size="11">(Local JSON fallback in dev)</text>
+
+  <!-- GitHub / CI Box -->
+  <rect x="870" y="370" width="210" height="110" rx="16" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+  <text x="975" y="400" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">GitHub (SaaS)</text>
+  <text x="975" y="424" text-anchor="middle" fill="#475569" font-size="12">Public Source Repository</text>
+  <text x="975" y="446" text-anchor="middle" fill="#475569" font-size="12">Auto-Deploy Hook → Vercel</text>
+  <text x="975" y="466" text-anchor="middle" fill="#64748b" font-size="11">Commit SHA exposed on /health</text>
+
+  <!-- Arrows -->
+  <line x1="220" y1="265" x2="306" y2="265" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="518" y1="255" x2="568" y2="255" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="413" y1="336" x2="413" y2="364" stroke="#64748b" stroke-width="2" marker-end="url(#arrowGray)"/>
+  <line x1="676" y1="336" x2="676" y2="364" stroke="#64748b" stroke-width="2" marker-end="url(#arrowGray)"/>
+  <line x1="782" y1="255" x2="868" y2="255" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="870" y1="425" x2="812" y2="425" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrowGray)"/>
+
+  <!-- Footer -->
+  <rect x="40" y="534" width="1040" height="54" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="64" y="558" fill="#0f172a" font-size="12" font-weight="700">Zero-Cost Guarantee:</text>
+  <text x="200" y="558" fill="#475569" font-size="12">Vercel Hobby (Free) · Neon/Supabase Free Tier · GitHub Free · No Credit Card Required · Stateless Serverless Design</text>
+  <text x="64" y="576" fill="#64748b" font-size="11">All cloud prices are simulated using the fictional ABES Cloud Rate Card — zero real cloud resources are billed.</text>
+</svg>
