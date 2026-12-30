@@ -11,6 +11,12 @@
 - **Problem Chosen:** Problem 2 — CloudWise (Service-Model and Cost Advisor)
 - **Summary:** Cloud workload advisor comparing costs, elasticity, break-even, and optimal reserved/on-demand plans.
 
+### Important Links
+- **Live Demo:** https://cloudwise-cost-advisor-mu.vercel.app/
+- **Health Check:** https://cloudwise-cost-advisor-mu.vercel.app/health
+- **GitHub Repository:** https://github.com/adarsh-rajput01/cloudwise-cost-advisor
+- **Architecture Diagram:** https://cloudwise-cost-advisor-mu.vercel.app/architecture-diagram.svg
+
 ---
 
 ## 2. System Parameters
